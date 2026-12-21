@@ -42,7 +42,7 @@
     "@vlp/config": "workspace:^",
     "@vlp/shared": "workspace:^",
     "tsup": "^9.0.0",
-    "tsx": "^4.23.15",
-    "vitest": "^5.1.1"
+    "tsx": "^4.23.16",
+    "vitest": "^5.1.2"
   }
 }
